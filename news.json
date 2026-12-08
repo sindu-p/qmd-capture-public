@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-08T00:22:56.975Z",
+  "updated": "2026-12-08T22:15:10.869Z",
   "items": [
+    {
+      "competitor": "Bicycle Health",
+      "title": "Bruce Perkins",
+      "source": "Asian Hospital & Healthcare Management",
+      "date": "2026-12-08",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNY3NaR0pDdjdIcXpEejc4dkhiV25LY3BfeDhocXZQT0lqTUg3aDhsZ2MwcDFNN3NCTGs2Q2htS0pjdnJnaUdtYU43SnpoMEtJYmlNRUhKYXAtcDFqNGptaw?oc=5"
+    },
+    {
+      "competitor": "Ophelia",
+      "title": "Telehealth Is a Boon for Older Patients, but Will It Get Taken Away?",
+      "source": "The New York Times",
+      "date": "2026-12-08",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ndG1Bbld6dFVPSnpNZS1KWmpXQjlPV3ZoQ1F3YVgzV0JCMlNRRmxBRTJPZUxlbzUyV1g0TWcxRDhqZ0Z0U2hVa1oxS1hNekFhYmlRRkRmRzZrUEQ0ZmJuZmlCbnZlM2tDQXBzeVlfVzVXNGtx?oc=5"
+    },
+    {
+      "competitor": "Boulder Care",
+      "title": "I survived multiple overdoses. Ohio shouldn't outlaw care that saved my life | Opinion",
+      "source": "The Columbus Dispatch",
+      "date": "2026-12-08",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVHRqMjh4c0F5Ym5WTnR4cl9CY1lCQU5uUWRFZ2tmZ3BhQU13cGVQOGctUUROdW9IZXdFMDZ6SmFxWlFkN1BpRU9DOFROVm1sd1RBQWgyc2U5eTlycy14RW9KeWVyM2w2M0FRLUtZT0l3UnBpTWJicGFkOFA4cXI4TkphdzNETkhSMDdwbVlKa0JtWlExMzJyQ0xQMzlMeFFzRkI0bGFTT2NQMmE1T1c0MF9SdlE?oc=5"
+    },
     {
       "competitor": "Bicycle Health",
       "title": "Ohio Bill Would Require In-Person Visits for Some Prescriptions",
@@ -14,13 +35,6 @@
       "source": "Bioengineer.org",
       "date": "2026-12-06",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDU2MTQ4MWw0N044bGlBWThjZktGWS1VaVpkWklmRGpYN01IdU9HcUN3RWIyMk90bWI4MWdKR2tXTmxXWndEdXNhS2tIQUFmQzlqZmZwSkdYRFR1YXlZMXdhSGVEb0hNa01oNHpRZl9WVlpvc1BabFc2MlNUSkZ4ZjZTME9FX2czaUljX0FZSHRTQ3NPbjhET0RuNTU5bmVOWVU3R2djcw?oc=5"
-    },
-    {
-      "competitor": "Ophelia",
-      "title": "Telehealth Is a Boon for Older Patients, but Will It Get Taken Away?",
-      "source": "The New York Times",
-      "date": "2026-12-05",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ndG1Bbld6dFVPSnpNZS1KWmpXQjlPV3ZoQ1F3YVgzV0JCMlNRRmxBRTJPZUxlbzUyV1g0TWcxRDhqZ0Z0U2hVa1oxS1hNekFhYmlRRkRmRzZrUEQ0ZmJuZmlCbnZlM2tDQXBzeVlfVzVXNGtx?oc=5"
     },
     {
       "competitor": "Bicycle Health",
@@ -42,20 +56,6 @@
       "source": "Behavioral Health Business",
       "date": "2026-12-02",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnlleFBZdVRIQVBxcU9FZ3pIcEg4R0NUMG9kSWdMdExMSDhlZDNpdzgzaUNNRXhORnU0ZGozUFBZTjh2MFBGTGYtZ0ZTUzZJc0Uwdlk4Qm01dXdsT3hJaTF0SU5nYUd0OWRQOFIyRlQ4RGllellOeVNzZzkwcHJ6RldhSnhOZVNEUjdvS0VVZTdYM1A1dFVQR1EyTklPb0V0U2x3UTZVdzMtTmdNLTg0VVVYMkxFQWZKTGhlUzlhSl9nMVJCamZ1cHJ2NFU2Zw?oc=5"
-    },
-    {
-      "competitor": "Bicycle Health",
-      "title": "DEA Unveils Long-Awaited Telemedicine Registration Rule, Scrapping In-Person Exam Requirement",
-      "source": "Behavioral Health Business",
-      "date": "2026-12-01",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZm00UXVLbVlUenFmcExxM0EwN0VhT0JwMEVxckl0eHN0MmJNNVh5V3g5aVpRR1ZXZVRhZDdkTmF0TEJmV1JUOFUwS0dTS0VlSTdrRWlEeUZIUVJPTHZJM3ZBTDh3VVZzNmx0V2xhNUNLMFlRVExLSXZVRGpoTWRGT2VTS19tM2xPbmp3enN0UVNhRk14NlRISTd6bk1MUVMzQ0ZwSWp1V0lVUTVqQlhERkxGWDR2STVuNTlSNkRDOEpkY2MyT1E?oc=5"
-    },
-    {
-      "competitor": "Ophelia",
-      "title": "Case Report Links Encorafenib to Suspected Opioid Withdrawal After Medication Switch",
-      "source": "Bioengineer.org",
-      "date": "2026-11-30",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnF1WUI2WkhGMkpJRGdUTjZONmc1WDk5REh6UUNKUGFldE1xcTlHYmVEa1A0b2lqQ1JaQzhUaU1GQ0NXZUdHUHdiYkJ1bmxyazY5T2lzTFJtQVhfTUoyd2lDaUE1QlZxaFhXdXMwNnNZZmM1VlFWMTlPOWRmZ3lVVTEzakhxeXR4OVNMbFQwNWVqbWg5Yy1MS3ZfWXNFd01NNEVXZkhXVFRtcXhOcUE?oc=5"
     },
     {
       "competitor": "Ophelia",
@@ -184,18 +184,18 @@
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZlFiR2ZqSWtKdURIS2IySU9CQzVUQVM1aTBaLVRaQ2lNN1VyVjliaUhKeGRTYXhCVnNJNlB3Mzl5UHRYeXZfcndTblBvOU9Mb3dIZnlBQ0FBTjh3ZW1MVW1VTlVibmRCRHc3RFZMQzlSZkRjc0lyY0g0LTl4WnhjOG1MbGtHWWc0NmRjejg2VGJwQjRGMnotU0FHNkZKNXA5ZDdrTGk1eTVZbzlNanpjRmFVSmN2ZDFWYVJJLXVzdVl4N00ySWFuem9sTnV3VEVvMzhmSElnRlJ6MnlNckliVThJeVRWSl85UXdUR3dXeXVrYlRFSmFLXy1pbGYxY1ZTT0JuUkFXY3FGZw?oc=5"
     },
     {
-      "competitor": "Boulder Care",
-      "title": "Addiction clinics see rising cases of kratom and 7-OH withdrawal",
-      "source": "The Boston Globe",
-      "date": "2026-09-22",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdHhKcVNhdElRZ3l6R2xwS0k5Q0hQdUVOMTgwLVN1Uy1NcHQzRVNxQlluOTlGWlg3WUQzMllkMEFTV1RnWUV1QkxOa0RsMHRNRzFnbTRYLVdJcHJ6dWhEZ2xzT1ViMXpINkZ3ZzRuXzJzcmRJamZVX0ltUGNUYk5BYlNFVi1SR0dmalJZUm1RZkdVZw?oc=5"
-    },
-    {
       "competitor": "Bicycle Health",
       "title": "8 SUD, Addiction Treatment Executives to Watch",
       "source": "Behavioral Health Business",
       "date": "2026-09-21",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS3dqbDRNeEQxcmxYZE9OOEw1N3NYeEV4TTgtMVZGS3V5SGxHd1d4aUZ1QllLd3g2OWEweTljMGUta1VWRi1TbHdhUXlmekZObXlCQzA1RHVoOTU3amoyRDlmR0V6Mmg3QjFZVnpiLUlrOGVxdmlyU084LTNuTWRXR1MtZmRfZDQ?oc=5"
+    },
+    {
+      "competitor": "Boulder Care",
+      "title": "Addiction clinics see rising cases of kratom and 7-OH withdrawal",
+      "source": "STAT",
+      "date": "2026-09-21",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzNQQVhTellta0dPVi0tTExXRi0wTGkxUG5Sb0I4U3ZmWGhBdTNvY3h5THRWYUlWMFZ3c25ReWZRZnRKR1NYbnJGSTBmQXNxZ0Z3SklhWEtNSS1qbVVjRXE0SmZDeUtqeXVQZGFCeFBBeExiQmVTODMtaldoS25RVTdZRkRveF8tN0gwTndR?oc=5"
     },
     {
       "competitor": "Boulder Care",
