@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:30:47.335Z",
+  "updated": "2026-12-26T16:47:28.115Z",
   "items": [
     {
       "competitor": "Workit Health",
@@ -30,6 +30,13 @@
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0MxUkNudi1GQVVaV0JXS0R0S3loakhEb19YWk9WaW1RSXFqY2lRVEU4UWVFYmRIM1NRZzlENW5qUUJKWUVWcE5EUHhHLWJralBaY3ZYbU9hTVNycVBSR3R5WnFkcmU5dktVOWFoSXFmRkJqTDQxZktfSWZhelVUZjg4TUZYNkpiRWRj?oc=5"
     },
     {
+      "competitor": "QuickMD",
+      "title": "Kratom and 7-OH Treatment Visits More Than Double at QuickMD as DEA Restrictions Take Effect",
+      "source": "Rutland Herald",
+      "date": "2026-12-12",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQV1I0MkR1bVBlTE1xLW5MNzZ5cklRUTNqY2lEb2JXQmZkTTRlaXg0QlQwck5Ma1dQcnhDa0UyVWRGNURtZDFUU21UdUZzUjJWRlVJRERFWFVUTmg2S3IyN1ZwUWhhYmZaeVc3bkZGc2J3NFl1NTFPZ21uNDlSd3hSWVpZcHlzT2ZCTTRGbmFacFhiOUNiX1d4YURpNldOeXRLYnZob2xibHpUSWhtcV9VRUZ2Q0FObkdLQ1RVTUdqd0pIVkhvYWxhXzczdVF1Ni1sMFJjczMtbWl2Y3Nkbmc4Z1pjRURGeV9HMWlVMEtRN3h6aG1ZV29lTHF4aUtkQUtnV2JuLQ?oc=5"
+    },
+    {
       "competitor": "Ophelia",
       "title": "Remote Health Care Exploded During the Pandemic. Is It Still Necessary?",
       "source": "The New York Times",
@@ -42,13 +49,6 @@
       "source": "Home Health Care News",
       "date": "2026-12-10",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObTh0Zl9nOUhLdFFYUlp2T25GNGMxd29QMnJfZWlDdUROaExEcENiMUF0VGtKbEQ5TTZmZlg3MzlvdWx3QmtIY01HQVJ1cXE3TmZzdTNwSEhrMFc3VVFXSi03eS1VLTgwZ3lOZ1FlRGNMYTVuS1ZsdjFmWTJEblk0cjl6RU5fMzQzWVIxemlxOVVWYndjZjhKSEZLMGFTdWFNTWZRMXh5blFJQTlB?oc=5"
-    },
-    {
-      "competitor": "QuickMD",
-      "title": "Kratom and 7-OH Treatment Visits More Than Double at QuickMD as DEA Restrictions Take Effect",
-      "source": "The Batesville Daily Guard",
-      "date": "2026-12-09",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPa0ItVWdjUlVOQWdDbjJnQ3lPcEtRUUhCeThZSGRfYjFCRy10Nko3eDItT0I5VUxsVk11azlxSkMyN09HYU14dUV4bDRucXl4V2xvTEpJSkl3eDF2dHlwZEp5b083dEpwQWtkX3pON18taXNwbHNxTlpnTjAyN2hLRUprTXdicmxaVzFFTG55SUZBbU9uSGhzdGd4NnpSSGVYa2FoWG9YbjYwcEh0cFhaNTJhdmZyc0xNdjhna1lqTWM0alNqZHhjU3ZCamM5RnAyLXNNckRISW5wa2FTYVY2SjE4SlRhcm4ybUhkUjZ5M1FnS2UwNUd0TmlKVm5zRDY5SmJnR2xlcEs?oc=5"
     },
     {
       "competitor": "Bicycle Health",
@@ -84,6 +84,13 @@
       "source": "Behavioral Health Business",
       "date": "2026-12-01",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZm00UXVLbVlUenFmcExxM0EwN0VhT0JwMEVxckl0eHN0MmJNNVh5V3g5aVpRR1ZXZVRhZDdkTmF0TEJmV1JUOFUwS0dTS0VlSTdrRWlEeUZIUVJPTHZJM3ZBTDh3VVZzNmx0V2xhNUNLMFlRVExLSXZVRGpoTWRGT2VTS19tM2xPbmp3enN0UVNhRk14NlRISTd6bk1MUVMzQ0ZwSWp1V0lVUTVqQlhERkxGWDR2STVuNTlSNkRDOEpkY2MyT1E?oc=5"
+    },
+    {
+      "competitor": "Ophelia",
+      "title": "Opioid Prescriptions Rose in Central China Driven by Anesthetic Analgesic Use",
+      "source": "Bioengineer.org",
+      "date": "2026-11-20",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTR0N2ZRUU0yYnJFOUNIQWd6dUctc3ZYbEcxdnQ1ck51REI0R0prLXFTMWF4TWlqeW5xY2F3Z2RGbWpUaGttazN5SlBzRXl2eENzWjNCLUNVOTh1UW5tNWR0S1V6NHVJWVFmMmJmT1V2aDZBZUV3dGJyTXR0VHh6dmc2bWt5cGo4cTFHVTF6NHBRaVYtY3hHaUNrNzlSeXZMOTN0OQ?oc=5"
     },
     {
       "competitor": "Bicycle Health",
@@ -147,6 +154,13 @@
       "source": "Yahoo Finance",
       "date": "2026-10-27",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQREFxYzRjeFNHNHI5Z0VnS3Y4a1A4QmRsNnNPZ3BZUzE2eEFkbTdlN04ydmhpQUlPZElRR3hGMVloRENSaS1wNUJycXFxblVHUUlWOTFTOE9yRXhkeUZFT3ZHaVNPZ3phNmRnNFhoU3lPczZsaUdVNnhjQXFOSG0tN0lrLVFLNUN4?oc=5"
+    },
+    {
+      "competitor": "Workit Health",
+      "title": "OpenLoop - Behind the Virtual Clinic",
+      "source": "yespress.io",
+      "date": "2026-10-21",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9kWTJHMWVSTUhUNnlTTHQtZl9NZHhrbWZKTzg2RWJrdFhoQ3AxTmpidEZ0V1lCVDlUMC1VeW5DU2FiUQ?oc=5"
     },
     {
       "competitor": "Workit Health",
