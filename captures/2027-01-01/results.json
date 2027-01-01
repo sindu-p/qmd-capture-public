@@ -1,0 +1,230 @@
+[
+  {
+    "name": "QuickMD",
+    "capturedAt": "2027-01-01T11:36:55.089Z",
+    "pages": {
+      "home": {
+        "title": "Online Doctor Visits, Same-Day Appointments | QuickMD",
+        "headline": "Take control of 7-OH and kratom\nwith online doctor visits",
+        "description": "See a licensed doctor online, often the same day. QuickMD treats addiction, mental health, menopause, and weight loss. No insurance required. Book now.",
+        "prices": []
+      },
+      "pricing": {
+        "title": "Pricing: What an Online Doctor Visit Costs | QuickMD",
+        "headline": "Quality care at prices you can afford",
+        "description": "Visit prices start at $19 and vary by service, with no insurance and no membership required. See what each QuickMD visit costs before you book.",
+        "prices": []
+      },
+      "opioid": {
+        "title": "Online Opioid Addiction Treatment | QuickMD",
+        "headline": "Online treatment for opioid addiction and dependence",
+        "description": "Treat opioid addiction online at QuickMD. Visits often same-day with a licensed doctor, Suboxone® if eligible, plus monthly care. No insurance required.",
+        "prices": []
+      },
+      "suboxone": {
+        "title": "Online Suboxone Doctors: Get a Prescription Today | QuickMD",
+        "headline": "Get your Suboxone® prescription online",
+        "description": "See online Suboxone doctors for opioid use disorder, 7-OH or kratom dependence. Same-day visits by phone or video. $99, no insurance required.",
+        "prices": [
+          "$99"
+        ]
+      },
+      "kratom": {
+        "title": "7-OH & Kratom Addiction Treatment Online | QuickMD",
+        "headline": "Get online treatment for 7⁠-⁠OH and kratom addiction",
+        "description": "Get online treatment for 7-OH and kratom addiction. Visits often same-day with a licensed doctor, no insurance required. Start today at QuickMD.",
+        "prices": [
+          "$79",
+          "$395",
+          "$99"
+        ]
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "Workit Health",
+    "capturedAt": "2027-01-01T11:37:14.554Z",
+    "pages": {
+      "home": {
+        "title": "Virtual Suboxone and Naltrexone for Addiction - Workit Health",
+        "headline": "Workit Health Presents:\nA Dopey Interview\nof  Erin Khar & Amy Dresner  · Wed, Nov 4 ·  7pm est  ·  Live on YouTube",
+        "description": "Workit Health is the most trusted provider of telemedicine opioid and alcohol treatment, including Suboxone and naltrexone.",
+        "prices": [
+          "$25",
+          "$35",
+          "$35 / mo",
+          "$75",
+          "$90",
+          "$300/mo",
+          "$150",
+          "$250"
+        ]
+      },
+      "pricing": {
+        "title": "Just a moment...",
+        "headline": "www.workithealth.com",
+        "description": null,
+        "prices": []
+      },
+      "opioid": {
+        "title": "Just a moment...",
+        "headline": "www.workithealth.com",
+        "description": null,
+        "prices": []
+      },
+      "kratom": {
+        "title": "Just a moment...",
+        "headline": "www.workithealth.com",
+        "description": null,
+        "prices": []
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "Bicycle Health",
+    "capturedAt": "2027-01-01T11:37:30.516Z",
+    "pages": {
+      "home": {
+        "title": "Bicycle Health: Confidential Online Suboxone Treatment",
+        "headline": "THE PATH AHEAD\nSTARTS\nHERE",
+        "description": "Embark on your journey to recovery with Bicycle Health, an online medication assisted treatment provider for opioid dependence.",
+        "prices": [
+          "$339/mo",
+          "$10"
+        ]
+      },
+      "pricing": {
+        "title": "Insurance & Pricing | Bicycle Health",
+        "headline": "HELPING PEOPLE LEAD FULFILLING LIVES, FREE FROM OPIOID ADDICTION.",
+        "description": "Online Medication Assisted Treatment for Opioid Dependence. Get meds at home.",
+        "prices": [
+          "$10"
+        ]
+      },
+      "how-it-works": {
+        "title": "How Bicycle Health Works | MAT, OUD Treatment Online | Bicycle Health",
+        "headline": "YOU DON'T HAVE TO FIGURE THIS OUT ALONE.",
+        "description": "Online Medication Assisted Treatment for Opioid Dependence. Get meds at home.",
+        "prices": [
+          "$10"
+        ]
+      },
+      "suboxone": {
+        "title": "Suboxone Online: Same-Day Online Suboxone Doctors | Bicycle Health",
+        "headline": "ONLINE SUBOXONE DOCTORS",
+        "description": "Get Suboxone online from licensed providers. Same-day appointments when possible, most insured patients pay under $35 a month, and self-pay is available.",
+        "prices": [
+          "$35",
+          "$339",
+          "$0",
+          "$150,",
+          "$150",
+          "$10"
+        ]
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "Ophelia",
+    "capturedAt": "2027-01-01T11:37:46.709Z",
+    "pages": {
+      "home": {
+        "title": "Online Treatment for Opioid Addiction & Dependence | Ophelia",
+        "headline": "Reduce opioid cravings and manage withdrawal with Suboxone®",
+        "description": "Get private, evidence-based opioid use disorder treatment at home. Video visits, local pharmacy pickup for Suboxone if eligible, and support 7 days a week.",
+        "prices": [
+          "$10/mo"
+        ]
+      },
+      "pricing": {
+        "title": "Online Suboxone Doctors that Accept Insurance | Ophelia",
+        "headline": "Find online Suboxone® treatment that takes your insurance",
+        "description": "Find online Suboxone doctors that take insurance with Ophelia. Check if Suboxone is covered on your plan, explore self-pay options, and understand costs.",
+        "prices": [
+          "$0",
+          "$10/mo",
+          "$10",
+          "$50",
+          "$245/mo",
+          "$250",
+          "$6,000"
+        ]
+      },
+      "how-it-works": {
+        "title": "How Ophelia Works: Online OUD Treatment With Suboxone | Ophelia",
+        "headline": "How Ophelia works",
+        "description": "See how Ophelia’s virtual care works: meet your team, get a Suboxone prescription if eligible, and get ongoing support 7 days a week.",
+        "prices": []
+      },
+      "opioid": {
+        "title": "Online Opioid Addiction Treatment | Virtual Clinicians for OUD | Ophelia",
+        "headline": "Online opioid addiction treatment from licensed virtual clinicians",
+        "description": "Explore online opioid addiction treatment options with licensed virtual clinicians, evidence-based medication, and ongoing support from Ophelia.",
+        "prices": [
+          "$10"
+        ]
+      },
+      "suboxone": {
+        "title": "Online Suboxone Doctors | Virtual Suboxone Clinic | Ophelia",
+        "headline": "Online Suboxone® treatment from licensed clinicians",
+        "description": "Get an online Suboxone prescription from licensed clinicians via telehealth. Manage opioid cravings and withdrawal symptoms with virtual Suboxone treatment.",
+        "prices": [
+          "$10",
+          "$10/mo"
+        ]
+      },
+      "kratom": {
+        "title": "Kratom & Opioid Use Disorder | Treatment That Works | Ophelia",
+        "headline": "Struggling with Kratom-derived products? There's a safer approach to treatment.",
+        "description": "Using kratom to manage opioid withdrawal? There's a safer, proven treatment. Ophelia offers telehealth MAT. Start treatment today from home.",
+        "prices": []
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "Boulder Care",
+    "capturedAt": "2027-01-01T11:38:09.414Z",
+    "pages": {
+      "home": {
+        "title": "Virtual Treatment for Opioid & Kratom & 7-OH Addiction | Boulder Care",
+        "headline": "Online addiction treatment, built by people who've been there",
+        "description": "Boulder Care offers virtual addiction treatment including suboxone and naltrexone for opioid, alcohol, and kratom (7-OH) recovery, plus ongoing support.",
+        "prices": []
+      },
+      "pricing": {
+        "title": "Eligibility and Insurance | Boulder Care",
+        "headline": "Check if Boulder accepts your insurance",
+        "description": "Boulder Care offer affordable care through Medicaid and commercial insurance in OR, WA, OH, NC, NM, and CO. Check insurance coverage in your area.",
+        "prices": [
+          "$400"
+        ]
+      },
+      "how-it-works": {
+        "title": "Get Started | Boulder Care",
+        "headline": "Getting started",
+        "description": "Get started with whole-person online opioid, alcohol, and SUD addiction treatment grounded in unconditional support. A dedicated care team with Drs, Peer support, and 24/7 care management. Call us at 503-563-2550 to get started - you’ve got people now.",
+        "prices": []
+      },
+      "services": {
+        "title": "Addiction Treatment Services | Boulder Care",
+        "headline": "Our Services",
+        "description": "We provide outpatient addiction support that goes beyond just medicine. At Boulder Care we offer comprehensive online care for people with substance use disorder, including expert clinicians, MAT, peer support, social services support, and complete care management.",
+        "prices": []
+      },
+      "ai-instructions-page": {
+        "title": "Official information about Boulder Care who offers virtual addiction treatment in seven states and accept insurance.",
+        "headline": "Official information about Boulder Care",
+        "description": "Up to date information about Boulder Care, an online platform that provides virtual addiction treatment, who also accepts insurance and provides care in seven states.",
+        "prices": [
+          "$35",
+          "$40/week"
+        ]
+      }
+    },
+    "errors": []
+  }
+]

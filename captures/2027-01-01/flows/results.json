@@ -1,0 +1,184 @@
+[
+  {
+    "name": "QuickMD",
+    "capturedAt": "2027-01-01T11:38:34.608Z",
+    "screens": [
+      {
+        "n": 1,
+        "label": "Homepage",
+        "url": "https://www.quick.md/",
+        "file": "flow-quickmd-1.png"
+      },
+      {
+        "n": 2,
+        "label": "State + service",
+        "url": "https://booking.quick.md/services?state=VA",
+        "file": "flow-quickmd-2.png"
+      }
+    ],
+    "gate": {
+      "atStep": 2,
+      "url": "https://booking.quick.md/services?state=VA",
+      "fieldsAsked": [
+        "What state are you in right now?"
+      ]
+    },
+    "errors": [],
+    "stepsReached": 2
+  },
+  {
+    "name": "Workit Health",
+    "capturedAt": "2027-01-01T11:38:51.300Z",
+    "screens": [
+      {
+        "n": 1,
+        "label": "Homepage",
+        "url": "https://www.workithealth.com/",
+        "file": "flow-workit-1.png"
+      },
+      {
+        "n": 2,
+        "label": "Sign-up splash",
+        "url": "https://app.workithealth.com/signup",
+        "file": "flow-workit-2.png"
+      },
+      {
+        "n": 3,
+        "label": "Profile form",
+        "url": "https://app.workithealth.com/onboarding/create_account",
+        "file": "flow-workit-3.png"
+      }
+    ],
+    "gate": {
+      "atStep": 3,
+      "url": "https://app.workithealth.com/onboarding/create_account",
+      "fieldsAsked": [
+        "First Name (Preferred) (Required)",
+        "Date of Birth (mm/dd/yyyy) (Required)",
+        "State (Required)",
+        "How did you hear about us? (Required)",
+        "Email Address (Required)",
+        "Phone Number (Required)",
+        "Your Password (Required)",
+        "Confirm Password (Required)",
+        "I agree to Workit's terms of service and privacy policy."
+      ]
+    },
+    "errors": [],
+    "stepsReached": 3
+  },
+  {
+    "name": "Bicycle Health",
+    "capturedAt": "2027-01-01T11:39:12.615Z",
+    "screens": [
+      {
+        "n": 1,
+        "label": "Homepage",
+        "url": "https://www.bicyclehealth.com/",
+        "file": "flow-bicycle-1.png"
+      },
+      {
+        "n": 2,
+        "label": "We are here to help",
+        "url": "https://www.bicyclehealth.com/we-are-here-to-help",
+        "file": "flow-bicycle-2.png"
+      },
+      {
+        "n": 3,
+        "label": "Intake form",
+        "url": "https://bicyclehealth.jotform.com/242005503718953?hours=closed",
+        "file": "flow-bicycle-3.png"
+      }
+    ],
+    "gate": {
+      "atStep": 3,
+      "url": "https://bicyclehealth.jotform.com/242005503718953?hours=closed",
+      "fieldsAsked": [
+        "All fields marked with* are required and must be completed.",
+        "Full Legal Name*",
+        "First Name",
+        "Last Name",
+        "Email*",
+        "Email"
+      ]
+    },
+    "errors": [],
+    "stepsReached": 3
+  },
+  {
+    "name": "Ophelia",
+    "capturedAt": "2027-01-01T11:39:40.351Z",
+    "screens": [
+      {
+        "n": 1,
+        "label": "Homepage",
+        "url": "https://ophelia.com/",
+        "file": "flow-ophelia-1.png"
+      },
+      {
+        "n": 2,
+        "label": "Join 20k+ patients",
+        "url": "https://welcome.ophelia.com/welcome",
+        "file": "flow-ophelia-2.png"
+      },
+      {
+        "n": 3,
+        "label": "What we offer",
+        "url": "https://welcome.ophelia.com/what-we-offer",
+        "file": "flow-ophelia-3.png"
+      },
+      {
+        "n": 4,
+        "label": "How it works",
+        "url": "https://welcome.ophelia.com/next-steps",
+        "file": "flow-ophelia-4.png"
+      },
+      {
+        "n": 5,
+        "label": "State of residence",
+        "url": "https://welcome.ophelia.com/residence-and-phone",
+        "file": "flow-ophelia-5.png"
+      }
+    ],
+    "gate": {
+      "atStep": 5,
+      "url": "https://welcome.ophelia.com/residence-and-phone",
+      "fieldsAsked": [
+        "Primary state of residence"
+      ]
+    },
+    "errors": [],
+    "stepsReached": 5
+  },
+  {
+    "name": "Boulder Care",
+    "capturedAt": "2027-01-01T11:40:22.955Z",
+    "screens": [
+      {
+        "n": 1,
+        "label": "Homepage",
+        "url": "https://www.boulder.care/",
+        "file": "flow-boulder-1.png"
+      },
+      {
+        "n": 2,
+        "label": "Eligibility + insurance",
+        "url": "https://www.boulder.care/eligibility-and-insurance",
+        "file": "flow-boulder-2.png"
+      },
+      {
+        "n": 3,
+        "label": "Get started (app hand-off)",
+        "url": "https://www.boulder.care/get-started-lp",
+        "file": "flow-boulder-3.png"
+      }
+    ],
+    "gate": {
+      "atStep": 3,
+      "url": "https://www.boulder.care/get-started-lp",
+      "fieldsAsked": []
+    },
+    "errors": [],
+    "stepsReached": 3
+  }
+]
